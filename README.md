@@ -13,9 +13,10 @@ Below here will contain the capstone project for the program, including any docu
 
 - [Code Review](https://youtu.be/1sKHKxZL77g)
 - [Code Review Alternative Link](https://vimeo.com/1245650487/b2c709ba34?share=copy&fl=cl&fe=ci)
-- [Enhancement 1: Software design and engineering](https://github.com/ARamon7997/Capstone-Enhancement-1)
-- [Enhancement 2: Algorithms and data structure]()
-- [Enhancement 3: Databases]()
+- [CS-350 Original Project Files](https://github.com/ARamon7997/ARamon7997.github.io/releases/download/Project-Files/Pre-Capstone.Project.zip)
+- [Enhancement 1: Software design and engineering]([https://github.com/ARamon7997/Capstone-Enhancement-1](https://github.com/ARamon7997/ARamon7997.github.io/releases/download/Enhancement-1/Capstone.Enhancement.1.zip))
+- [Enhancement 2: Algorithms and data structure](https://github.com/ARamon7997/ARamon7997.github.io/releases/download/Enhancement-2/Capstone.Enhancement.2.zip)
+- [Enhancement 3: Databases](https://github.com/ARamon7997/ARamon7997.github.io/releases/download/Enhancement-3/Capstone.Enhancement.3.zip)
 
 ## Technical Skills
 
