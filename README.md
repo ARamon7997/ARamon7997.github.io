@@ -1,4 +1,4 @@
-#### Ramon Alvarado Computer Science ePortfolio
+## Ramon Alvarado Computer Science ePortfolio
 
 ## Projects
 The projects that are below here have been done throughout the course of my tenure here at Southern New Hampshire University
@@ -8,7 +8,7 @@ The projects that are below here have been done throughout the course of my tenu
 - [CS-305: Software Security](https://github.com/ARamon7997/CS-305-Mod-8)
 - [CS-330: Comp Graphic and Visualization](https://github.com/ARamon7997/CS-330-Journal)
 
-### Capstone Project
+# Capstone Project
 
 Below here will contain the capstone project for the program, including any documentation and enhancements done.
 
