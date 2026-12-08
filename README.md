@@ -1,5 +1,4 @@
-Ramon Alvarado Computer Science ePortfolio
----
+#### Ramon Alvarado Computer Science ePortfolio
 
 ## Projects
 The projects that are below here have been done throughout the course of my tenure here at Southern New Hampshire University
