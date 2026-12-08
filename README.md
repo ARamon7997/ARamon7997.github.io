@@ -1,7 +1,7 @@
 # Ramon Alvarado Computer Science ePortfolio
 
 
-# Capstone Project
+## Capstone Project
 
 Below here will contain the capstone project for the program, including any documentation and enhancements done.
 
@@ -25,7 +25,7 @@ Below here will contain the capstone project for the program, including any docu
 - [Enhancement 3 Narrative](https://github.com/ARamon7997/ARamon7997.github.io/releases/download/Enhancement-3/Enhancement.3.Narrrative.docx)
 
  
-## Projects
+### Projects
 The projects that are below here have been done throughout the course of my tenure here at Southern New Hampshire University
 
 - [CS-250: Software Development Lifecycle](https://github.com/ARamon7997/Scrum-Portfolio)
@@ -34,7 +34,7 @@ The projects that are below here have been done throughout the course of my tenu
 - [CS-330: Comp Graphic and Visualization](https://github.com/ARamon7997/CS-330-Journal)
   
 
-### Technical Skills
+#### Technical Skills
 
 - Software Development/Troubleshooting
 - Database Development/Management
