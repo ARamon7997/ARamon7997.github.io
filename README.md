@@ -18,15 +18,17 @@ Below here will contain the capstone project for the program, including any docu
 - [CS-350 Original Project Files](https://github.com/ARamon7997/ARamon7997.github.io/releases/download/Project-Files/Pre-Capstone.Project.zip)
   
 - [Enhancement 1: Software design and engineering](https://github.com/ARamon7997/ARamon7997.github.io/releases/download/Enhancement-1/Capstone.Enhancement.1.zip)
+   **REQUIRES CERTIFICATES AND KEYS: please [Click here](https://github.com/ARamon7997/ARamon7997.github.io/releases/tag/Enhancement-1) for more details**
 - [Enhancement 1 Narrative](https://github.com/ARamon7997/ARamon7997.github.io/releases/download/Enhancement-1/Enhancement.1.Narrrative.docx)
-  **REQUIRES CERTIFICATES AND KEYS: please [Click here](https://github.com/ARamon7997/ARamon7997.github.io/releases/tag/Enhancement-1) for more details**
+ 
   
 - [Enhancement 2: Algorithms and data structure](https://github.com/ARamon7997/ARamon7997.github.io/releases/download/Enhancement-2/Capstone.Enhancement.2.zip)
 - [Enhancement 2 Narrative](https://github.com/ARamon7997/ARamon7997.github.io/releases/download/Enhancement-2/Enhancement.2.Narrrative.docx)
   
 - [Enhancement 3: Databases](https://github.com/ARamon7997/ARamon7997.github.io/releases/download/Enhancement-3/Capstone.Enhancement.3.zip)
+   **REQUIRES CERTIFICATES AND KEYS: please [Click here](https://github.com/ARamon7997/ARamon7997.github.io/releases/tag/Enhancement-3) for more details**
 - [Enhancement 3 Narrative](https://github.com/ARamon7997/ARamon7997.github.io/releases/download/Enhancement-3/Enhancement.3.Narrrative.docx)
-  **REQUIRES CERTIFICATES AND KEYS: please [Click here](https://github.com/ARamon7997/ARamon7997.github.io/releases/tag/Enhancement-3) for more details**
+ 
 
 ## Technical Skills
 
