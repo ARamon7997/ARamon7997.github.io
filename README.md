@@ -1,5 +1,5 @@
 ---
-Title: Ramon Alvarado Computer Science ePortfolio
+Ramon Alvarado Computer Science ePortfolio
 ---
 
 ## Projects
